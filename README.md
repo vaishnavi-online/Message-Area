@@ -2,6 +2,8 @@
 
 📝 Real-Time Character Counter Web Application
 
+Link... Check this out [https://message-area.vercel.app/]
+
 This project is a simple yet interactive character counter web application developed using HTML, CSS, and JavaScript. It allows users to type a message in a textarea while tracking the number of characters entered in real time.
 
 🔹 Features
